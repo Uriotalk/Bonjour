@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Week in Paris • Essential French Phrases</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f4ed;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    h1 { margin: 0; font-size: 2.8rem; }
+    .subtitle { font-style: italic; margin-top: 0.5rem; opacity: 0.9; }
+
+    nav {
+      background: #e74c3c;
+      padding: 0.8rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+    nav a:hover { background: rgba(255,255,255,0.2); }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .section {
+      background: white;
+      margin-bottom: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .section h2 {
+      background: #2c3e50;
+      color: white;
+      padding: 1.2rem 1.8rem;
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    .phrases {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1rem;
+      padding: 1.8rem;
+    }
+    .phrase-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      transition: transform 0.2s;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .phrase-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .phrase-text {
+      flex: 1;
+    }
+    .french { 
+      font-size: 1.25rem; 
+      font-weight: bold; 
+      color: #2c3e50; 
+      display: block;
+    }
+    .phonetic { 
+      color: #e74c3c; 
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+    .english {
+      margin-top: 0.4rem;
+      color: #555;
+    }
+    .speak-btn {
+      background: none;
+      border: none;
+      font-size: 1.7rem;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 50%;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+    .speak-btn:hover {
+      background: #fff3cd;
+      transform: scale(1.15);
+    }
+    .cultural {
+      background: #fff9e6;
+      border-left: 5px solid #f1c40f;
+      padding: 1.2rem 1.5rem;
+      margin: 1.5rem 1.8rem;
+      border-radius: 6px;
+      font-size: 0.97rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2.5rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 3rem;
+    }
+    .print-btn {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #e74c3c;
+      color: white;
+      padding: 14px 22px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>One Week in Paris</h1>
+    <p class="subtitle">Your Essential French Phrase Guide <span style="font-size:1.4rem;">🔊</span></p>
+  </header>
+
+  <nav>
+    <a href="#greetings">Greetings</a>
+    <a href="#hotel">Hotel</a>
+    <a href="#transport">Transport</a>
+    <a href="#directions">Directions</a>
+    <a href="#shopping">Shopping</a>
+    <a href="#cafe">Café</a>
+    <a href="#restaurant">Restaurant</a>
+    <a href="#money">Money</a>
+    <a href="#park">Park</a>
+    <a href="#emergency">Emergency</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- 1. Greetings -->
+    <div id="greetings" class="section">
+      <h2>1. Greetings &amp; Courtesy</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Bonjour</span><span class="phonetic">bohn-zhoor</span><div class="english">Hello / Good day</div></div>
+          <button class="speak-btn" onclick="speak('Bonjour')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Bonsoir</span><span class="phonetic">bohn-swahr</span><div class="english">Good evening</div></div>
+          <button class="speak-btn" onclick="speak('Bonsoir')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Au revoir</span><span class="phonetic">oh ruh-vwahr</span><div class="english">Goodbye</div></div>
+          <button class="speak-btn" onclick="speak('Au revoir')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Merci beaucoup</span><span class="phonetic">mair-see boh-koo</span><div class="english">Thank you very much</div></div>
+          <button class="speak-btn" onclick="speak('Merci beaucoup')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">S’il vous plaît</span><span class="phonetic">seel voo play</span><div class="english">Please</div></div>
+          <button class="speak-btn" onclick="speak('S’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Excusez-moi</span><span class="phonetic">ex-koo-zay mwah</span><div class="english">Excuse me</div></div>
+          <button class="speak-btn" onclick="speak('Excusez-moi')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Pardon</span><span class="phonetic">pahr-dohn</span><div class="english">Sorry</div></div>
+          <button class="speak-btn" onclick="speak('Pardon')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je ne comprends pas</span><span class="phonetic">zhuh nuh kohm-prahn pah</span><div class="english">I don’t understand</div></div>
+          <button class="speak-btn" onclick="speak('Je ne comprends pas')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Parlez-vous anglais ?</span><span class="phonetic">par-lay voo ahn-glay</span><div class="english">Do you speak English?</div></div>
+          <button class="speak-btn" onclick="speak('Parlez-vous anglais ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Oui / Non</span><span class="phonetic">wee / nohn</span><div class="english">Yes / No</div></div>
+          <button class="speak-btn" onclick="speak('Oui')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À bientôt</span><span class="phonetic">ah byan-toh</span><div class="english">See you soon</div></div>
+          <button class="speak-btn" onclick="speak('À bientôt')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Comment ça va ?</span><span class="phonetic">koh-mahn sah vah</span><div class="english">How are you?</div></div>
+          <button class="speak-btn" onclick="speak('Comment ça va ?')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> Always greet with "Bonjour" or "Bonsoir" when entering any shop, café or restaurant. French service is polite but direct — respect gets you better treatment.</div>
+    </div>
+
+    <!-- 2. Hotel -->
+    <div id="hotel" class="section">
+      <h2>2. Hotel Etiquette</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">J’ai une réservation</span><span class="phonetic">zhay oon ray-zair-va-syon</span><div class="english">I have a reservation</div></div>
+          <button class="speak-btn" onclick="speak('J’ai une réservation')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je voudrais une chambre</span><span class="phonetic">zhuh voo-dray oon shahm-bruh</span><div class="english">I would like a room</div></div>
+          <button class="speak-btn" onclick="speak('Je voudrais une chambre')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À quelle heure est le petit-déjeuner ?</span><span class="phonetic">ah kel uhr eh luh puh-tee day-zhuh-nay</span><div class="english">What time is breakfast?</div></div>
+          <button class="speak-btn" onclick="speak('À quelle heure est le petit-déjeuner ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">La chambre est prête ?</span><span class="phonetic">lah shahm-bruh eh pret</span><div class="english">Is the room ready?</div></div>
+          <button class="speak-btn" onclick="speak('La chambre est prête ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Puis-je avoir une autre serviette ?</span><span class="phonetic">pwee zhuh ah-vwahr oon oh-truh sair-vyet</span><div class="english">Can I have another towel?</div></div>
+          <button class="speak-btn" onclick="speak('Puis-je avoir une autre serviette ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Le WiFi est gratuit ?</span><span class="phonetic">luh wee-fee eh grah-tweet</span><div class="english">Is WiFi free?</div></div>
+          <button class="speak-btn" onclick="speak('Le WiFi est gratuit ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je pars demain</span><span class="phonetic">zhuh par duh-mahn</span><div class="english">I’m leaving tomorrow</div></div>
+          <button class="speak-btn" onclick="speak('Je pars demain')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Il y a un problème</span><span class="phonetic">eel yah uhn pro-blem</span><div class="english">There is a problem</div></div>
+          <button class="speak-btn" onclick="speak('Il y a un problème')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">La climatisation ne marche pas</span><span class="phonetic">lah klee-mah-tee-za-syon nuh marsh pah</span><div class="english">The AC doesn’t work</div></div>
+          <button class="speak-btn" onclick="speak('La climatisation ne marche pas')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Puis-je laisser mes bagages ?</span><span class="phonetic">pwee zhuh leh-say may bah-gahzh</span><div class="english">Can I leave my luggage?</div></div>
+          <button class="speak-btn" onclick="speak('Puis-je laisser mes bagages ?')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> French hotels tend to be formal. Tipping housekeeping (€1–2 per day) is appreciated but not required.</div>
+    </div>
+
+    <!-- 3. Transport -->
+    <div id="transport" class="section">
+      <h2>3. Transportation</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Où est la station de métro ?</span><span class="phonetic">oo eh lah sta-syon duh may-troh</span><div class="english">Where is the metro station?</div></div>
+          <button class="speak-btn" onclick="speak('Où est la station de métro ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Un ticket pour le métro, s’il vous plaît</span><span class="phonetic">uhn tee-kay poor luh may-troh</span><div class="english">A metro ticket, please</div></div>
+          <button class="speak-btn" onclick="speak('Un ticket pour le métro, s’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je vais à...</span><span class="phonetic">zhuh vay ah</span><div class="english">I’m going to...</div></div>
+          <button class="speak-btn" onclick="speak('Je vais à...')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À quelle heure part le train ?</span><span class="phonetic">ah kel uhr pahr luh trehn</span><div class="english">What time does the train leave?</div></div>
+          <button class="speak-btn" onclick="speak('À quelle heure part le train ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Un aller-retour pour...</span><span class="phonetic">uhn ah-lay ruh-toor poor</span><div class="english">A round trip to...</div></div>
+          <button class="speak-btn" onclick="speak('Un aller-retour pour...')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je suis perdu(e)</span><span class="phonetic">zhuh swee pair-doo</span><div class="english">I’m lost</div></div>
+          <button class="speak-btn" onclick="speak('Je suis perdu')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Où est l’arrêt de bus ?</span><span class="phonetic">oo eh lah-ray duh boos</span><div class="english">Where is the bus stop?</div></div>
+          <button class="speak-btn" onclick="speak('Où est l’arrêt de bus ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Validez votre ticket</span><span class="phonetic">va-lee-day voh-truh tee-kay</span><div class="english">Validate your ticket</div></div>
+          <button class="speak-btn" onclick="speak('Validez votre ticket')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> Always validate your ticket. Stand on the right on escalators.</div>
+    </div>
+
+    <!-- 4. Directions -->
+    <div id="directions" class="section">
+      <h2>4. Directions</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À droite</span><span class="phonetic">ah drwaht</span><div class="english">To the right</div></div>
+          <button class="speak-btn" onclick="speak('À droite')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À gauche</span><span class="phonetic">ah gohsh</span><div class="english">To the left</div></div>
+          <button class="speak-btn" onclick="speak('À gauche')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Tout droit</span><span class="phonetic">too drwah</span><div class="english">Straight ahead</div></div>
+          <button class="speak-btn" onclick="speak('Tout droit')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">C’est loin ?</span><span class="phonetic">seh lwahn</span><div class="english">Is it far?</div></div>
+          <button class="speak-btn" onclick="speak('C’est loin ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Où est... ?</span><span class="phonetic">oo eh</span><div class="english">Where is...?</div></div>
+          <button class="speak-btn" onclick="speak('Où est')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Tournez à gauche</span><span class="phonetic">toor-nay ah gohsh</span><div class="english">Turn left</div></div>
+          <button class="speak-btn" onclick="speak('Tournez à gauche')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Pouvez-vous m’aider ?</span><span class="phonetic">poo-vay voo may-day</span><div class="english">Can you help me?</div></div>
+          <button class="speak-btn" onclick="speak('Pouvez-vous m’aider ?')">🔊</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. Shopping -->
+    <div id="shopping" class="section">
+      <h2>5. Shopping</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Combien ça coûte ?</span><span class="phonetic">kohm-byen sah koot</span><div class="english">How much does this cost?</div></div>
+          <button class="speak-btn" onclick="speak('Combien ça coûte ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">C’est trop cher</span><span class="phonetic">seh troh shair</span><div class="english">It’s too expensive</div></div>
+          <button class="speak-btn" onclick="speak('C’est trop cher')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je peux essayer ?</span><span class="phonetic">zhuh puh es-say-yay</span><div class="english">Can I try it on?</div></div>
+          <button class="speak-btn" onclick="speak('Je peux essayer ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je le prends</span><span class="phonetic">zhuh luh prahn</span><div class="english">I’ll take it</div></div>
+          <button class="speak-btn" onclick="speak('Je le prends')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Vous acceptez les cartes ?</span><span class="phonetic">voo-zak-sep-tay lay kart</span><div class="english">Do you accept cards?</div></div>
+          <button class="speak-btn" onclick="speak('Vous acceptez les cartes ?')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> Haggling is rare in regular shops. Be polite in small boutiques.</div>
+    </div>
+
+    <!-- 6. Café -->
+    <div id="cafe" class="section">
+      <h2>6. At the Café</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Un café, s’il vous plaît</span><span class="phonetic">uhn kah-fay</span><div class="english">A coffee, please</div></div>
+          <button class="speak-btn" onclick="speak('Un café, s’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Un croissant</span><span class="phonetic">uhn krwah-sahn</span><div class="english">A croissant</div></div>
+          <button class="speak-btn" onclick="speak('Un croissant')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">L’addition, s’il vous plaît</span><span class="phonetic">lah-dee-syon</span><div class="english">The check, please</div></div>
+          <button class="speak-btn" onclick="speak('L’addition, s’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">À emporter</span><span class="phonetic">ah ahm-por-tay</span><div class="english">To go</div></div>
+          <button class="speak-btn" onclick="speak('À emporter')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> Cafés are for lingering. Round up or leave €0.50–1 for good service.</div>
+    </div>
+
+    <!-- 7. Restaurant -->
+    <div id="restaurant" class="section">
+      <h2>7. At a Restaurant</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Une table pour deux, s’il vous plaît</span><span class="phonetic">oon tah-bluh poor duh</span><div class="english">A table for two, please</div></div>
+          <button class="speak-btn" onclick="speak('Une table pour deux, s’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Je suis végétarien(ne)</span><span class="phonetic">zhuh swee vay-zhay-ta-ryen</span><div class="english">I am vegetarian</div></div>
+          <button class="speak-btn" onclick="speak('Je suis végétarien')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Qu’est-ce que vous recommandez ?</span><span class="phonetic">kes kuh voo ruh-koh-mahn-day</span><div class="english">What do you recommend?</div></div>
+          <button class="speak-btn" onclick="speak('Qu’est-ce que vous recommandez ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">L’addition, s’il vous plaît</span><span class="phonetic">lah-dee-syon</span><div class="english">The check, please</div></div>
+          <button class="speak-btn" onclick="speak('L’addition, s’il vous plaît')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">C’était délicieux</span><span class="phonetic">seh-tay day-lee-syuh</span><div class="english">It was delicious</div></div>
+          <button class="speak-btn" onclick="speak('C’était délicieux')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Une carafe d’eau</span><span class="phonetic">oon kah-raf doh</span><div class="english">A jug of water</div></div>
+          <button class="speak-btn" onclick="speak('Une carafe d’eau')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> Service is included (15%). Tipping is optional — round up or leave €1–2 for excellent service.</div>
+    </div>
+
+    <!-- 8. Money -->
+    <div id="money" class="section">
+      <h2>8. Money &amp; Payments</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Puis-je payer par carte ?</span><span class="phonetic">pwee zhuh pay-yay par kart</span><div class="english">Can I pay by card?</div></div>
+          <button class="speak-btn" onclick="speak('Puis-je payer par carte ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Avez-vous un distributeur ?</span><span class="phonetic">ah-vay voo zuhn dee-stree-byoo-tair</span><div class="english">Do you have an ATM?</div></div>
+          <button class="speak-btn" onclick="speak('Avez-vous un distributeur ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">C’est combien en tout ?</span><span class="phonetic">seh kohm-byen ahn too</span><div class="english">How much is it total?</div></div>
+          <button class="speak-btn" onclick="speak('C’est combien en tout ?')">🔊</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Park -->
+    <div id="park" class="section">
+      <h2>9. At the Park</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Est-ce qu’on peut pique-niquer ?</span><span class="phonetic">es kohn puh peek-nee-kay</span><div class="english">Can we picnic here?</div></div>
+          <button class="speak-btn" onclick="speak('Est-ce qu’on peut pique-niquer ?')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Puis-je prendre une photo ?</span><span class="phonetic">pwee zhuh prahn-druh oon foh-toh</span><div class="english">Can I take a photo?</div></div>
+          <button class="speak-btn" onclick="speak('Puis-je prendre une photo ?')">🔊</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10. Emergency -->
+    <div id="emergency" class="section">
+      <h2>10. Emergency &amp; Help</h2>
+      <div class="phrases">
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Aidez-moi !</span><span class="phonetic">ay-day mwah</span><div class="english">Help me!</div></div>
+          <button class="speak-btn" onclick="speak('Aidez-moi !')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">J’ai besoin d’un médecin</span><span class="phonetic">zhay buh-zwahn duhn mayd-sahn</span><div class="english">I need a doctor</div></div>
+          <button class="speak-btn" onclick="speak('J’ai besoin d’un médecin')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Appelez la police</span><span class="phonetic">ah-puh-lay lah poh-lees</span><div class="english">Call the police</div></div>
+          <button class="speak-btn" onclick="speak('Appelez la police')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Au secours !</span><span class="phonetic">oh suh-koor</span><div class="english">Help!</div></div>
+          <button class="speak-btn" onclick="speak('Au secours !')">🔊</button>
+        </div>
+        <div class="phrase-card">
+          <div class="phrase-text"><span class="french">Où sont les toilettes ?</span><span class="phonetic">oo sohn lay twah-let</span><div class="english">Where are the toilets?</div></div>
+          <button class="speak-btn" onclick="speak('Où sont les toilettes ?')">🔊</button>
+        </div>
+      </div>
+      <div class="cultural"><strong>Cultural Tip:</strong> In emergencies, dial 112 (European emergency number).</div>
+    </div>
+
+  </div>
+
+  <a href="#" onclick="window.print()" class="print-btn">🖨️ Print Cheat Sheet</a>
+
+  <footer>
+    <p>Made for happy travelers in Paris • Click the speaker 🔊 to hear native pronunciation</p>
+  </footer>
+
+  <script>
+    function speak(text) {
+      if ('speechSynthesis' in window) {
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'fr-FR';
+        utterance.rate = 0.92;
+        utterance.pitch = 1;
+        speechSynthesis.speak(utterance);
+      } else {
+        alert("Text-to-speech is not supported in your browser. Try Chrome, Edge or Safari.");
+      }
+    }
+  </script>
+
+</body>
+</html>
